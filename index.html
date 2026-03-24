@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Expense Tracker Pro</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="app">
+
+  <h1>💰 Expense Tracker</h1>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Balance</h3>
+      <p id="balance">₹0</p>
+    </div>
+
+    <div class="card income">
+      <h3>Income</h3>
+      <p id="income">₹0</p>
+    </div>
+
+    <div class="card expense">
+      <h3>Expense</h3>
+      <p id="expense">₹0</p>
+    </div>
+  </div>
+
+  <div class="form">
+    <input type="text" id="text" placeholder="Description">
+    <input type="number" id="amount" placeholder="Amount">
+
+    <select id="category">
+      <option>Food</option>
+      <option>Travel</option>
+      <option>Bills</option>
+    </select>
+
+    <button onclick="addTransaction()">Add</button>
+  </div>
+
+  <ul id="list"></ul>
+
+  <canvas id="chart"></canvas>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
